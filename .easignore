@@ -1,0 +1,2 @@
+# Ignore Gradle cache (causing lock issues on Windows)
+android/.gradle
